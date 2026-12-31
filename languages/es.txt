@@ -1,0 +1,151 @@
+# Spanish
+# Each line is: key = text. Only change what comes after the =
+# Keep {0} and {1} where they are: names or numbers go there. If you delete a line, the built-in English text is used.
+# Save the file as UTF-8 and reopen the launcher.
+
+# --- Main screen ---
+help = Pulsa JUGAR o Enter para empezar
+play = JUGAR
+starting = INICIANDO…
+moves = MOVIMIENTOS
+credit = Street Fighter © CAPCOM · Mod no oficial, solo para jugar sin conexión
+option.controls = Controles simplificados (LB / LT)
+option.charge = Carga instantánea
+option.rivals = Rivales del Arcade con trajes variados
+option.me = Trajes al azar para mí
+option.stages = Escenarios al azar (ruta SFV del Arcade)
+button.costumes = ELEGIR TRAJES
+button.stages = ELEGIR ESCENARIOS
+back = VOLVER
+
+# --- Messages when you change an option ---
+msg.controls.on = LB = especiales (con dirección). LT = Critical Art, → V-Skill, ↓ V-Trigger y ← V-Reversal. Pulsa MOVIMIENTOS para verlos.
+msg.controls.off = Controles normales.
+msg.charge.on = Guile, Bison, Chun-Li y compañía ya no tienen que mantener la dirección. También afecta a la CPU.
+msg.charge.off = Carga normal.
+msg.rivals.on = Los rivales del Arcade llevarán trajes y colores variados. Tu traje lo sigues eligiendo tú.
+msg.rivals.off = Los rivales del Arcade llevarán su traje y color de siempre.
+msg.me.on = En Arcade llevarás un traje al azar de los encendidos en ELEGIR TRAJES. Solo es visual.
+msg.me.off = Llevarás el traje que elijas.
+msg.stages.on = En la ruta SFV del Arcade, cada pelea irá en un escenario al azar de los encendidos. Solo es visual.
+msg.stages.off = Cada pelea irá en el escenario que ponga el juego.
+msg.color.on = Cada rival llevará un color al azar entre los que tiene su traje.
+msg.color.off = Cada rival llevará el primer color de su traje.
+
+# --- Costume and stage screens ---
+costumes.title = TRAJES
+stages.title = ESCENARIOS
+counter = {0} de {1} encendidos
+costumes.all = Todos los trajes
+stages.all = Todos los escenarios
+costumes.color = Color al azar
+costumes.color.off = Color al azar (ahora, siempre el primero)
+costumes.empty = No hay trajes en este grupo.
+stages.empty = No hay escenarios en este grupo.
+costumes.help = Pulsa el nombre de un grupo para ver sus trajes. El número indica sus colores; con «?», sin confirmar.
+stages.help = Solo para la ruta SFV del Arcade. Pulsa un grupo para ver sus escenarios. Con «?», grupo o nombre sin confirmar.
+msg.all.on = {0}: todo encendido.
+msg.all.off = {0}: todo apagado.
+msg.one.on = {0}: encendido.
+msg.one.off = {0}: apagado.
+msg.no_costumes = Cada rival llevará su traje de siempre.
+msg.no_stages = Sin ninguno encendido, el escenario lo pone el juego.
+msg.none_left = No le queda ninguno: llevará su traje de siempre.
+msg.unconfirmed_name = (nombre sin confirmar)
+msg.unconfirmed_group = (grupo sin confirmar)
+
+# --- Group names ---
+group.basics = Básicos
+group.nostalgia = Nostalgia
+group.summer = Verano
+group.school = Escolares
+group.professions = Profesiones
+group.sports = Deporte
+group.holidays = Fiestas
+group.halloween = Halloween
+group.track_suits = Chándal
+group.esports_track_suits = Chándal de esports
+group.crossovers = Crossovers
+group.brands = Marcas
+group.specials = Especiales
+group.unnamed = Sin nombre
+group.all = Todos
+group.day = Día
+group.night = Noche
+group.classics = Clásicos
+group.others = Otros
+
+# --- Notices and errors ---
+status.starting = Iniciando {0}…
+status.running = {0} en marcha. ¡A pelear!
+status.already_open = El juego ya está abierto. Ciérralo antes de pulsar JUGAR.
+status.no_game = No se encontró StreetFighterV.exe. Pon la carpeta del mod dentro de la del juego.
+status.late = El juego no arrancó en 2 minutos.
+status.no_mod = El mod no está activo: falta la carpeta engine o runtime. Descomprime otra vez el mod entero.
+status.error = Error: {0}
+error.file = Falta {0} o no se puede leer.
+error.save = No se pudo guardar: {0}
+error.moves = Falta moves.html junto al launcher.
+error.table = No se pudo abrir la tabla: {0}
+
+# --- moves.html (here <b> and </b> make text bold) ---
+m.page = SFV · Movimientos con LB y LT
+m.title = MOVIMIENTOS
+m.intro = Pulsa el botón (con o sin dirección) y el golpe sale al momento, sin agacharse ni dar un paso antes. Las direcciones son relativas: → es siempre hacia el rival.
+m.lb.title = LB · especiales
+m.lb.medium = versión media
+m.lb.ex_t = LB + X, o LB + A
+m.lb.ex = versión EX, con la misma dirección y también en el aire. Gasta barra; si no llega o no hay EX, sale la normal
+m.lb.again_t = LB otra vez
+m.lb.again = durante el movimiento: su continuación, con la dirección que marques. Nunca sale sola
+m.lb.hold_t = Mantener LB
+m.lb.hold = versión mantenida, en los que la tienen; un toque da la normal
+m.lb.strength_t = Débil y fuerte
+m.lb.strength = haciendo el comando a mano
+m.lb.wait_t = Si aún no puede salir
+m.lb.wait = se guarda un instante y sale en cuanto puede
+m.lt.title = LT · barras
+m.lt.ca = Critical Art (barra CA llena)
+m.lt.reversal = V-Reversal si estás bloqueando un golpe; si no, V-Shift
+m.lt.taunt = burla (en Entrenamiento sigue reiniciando la posición)
+m.table = Los 45 personajes · LB
+m.search = Buscar personaje o movimiento…
+m.character = Personaje
+m.air = LB en el aire
+m.followups = CONTINUACIONES
+m.reversal = ← + LT al bloquear · V-Reversal?
+m.note.symbols = <b>= LB</b>: esa dirección no tiene movimiento propio y repite el de LB solo. <b>°</b> no tiene versión EX. <b>?</b> nombre sin confirmar. <b>/</b> dos movimientos: sale el que toca según el estado (la garra de Vega, la forma de Zeku…). En el aire, algunos solo salen en salto hacia delante: es regla del juego (Tatsumaki de Ryu).
+m.note.followups = <b>CONTINUACIONES</b>: después de ▸ va lo que pulsas durante ese movimiento (LB = sin dirección). Una dirección que no aparece hace lo mismo que LB solo. Con LB + X o A sale la versión EX si gasta barra; donde pone LB+X/A, solo sale así. «(fuerte)», «(débil)» o un movimiento que no está en LB: empiezas a mano y sigues con LB. Ninguna está probada aún en un combate. Las versiones mantenidas aún no están probadas en un combate.
+m.note.lt = El V-Skill y el V-Trigger son el I o el II según lo que elijas antes de la pelea. ← + LT hace V-Shift cuando no estás bloqueando. Con su V-Trigger activo, Akuma (I) y Kage (II) hacen Raging Demon en vez de su Critical Art normal.
+m.note.names = Nombres oficiales en inglés. Los de LB están comprobados con el comando que guarda el juego. Los de LT llevan <b>?</b> en la cabecera: el tipo de movimiento sale de los datos del juego, pero el nombre viene solo de una lista pública y no se ha podido cruzar.
+
+# --- Short phrases inside the moves.html tables ---
+c.hold = Mantener LB
+c.again = (LB otra vez)
+c.level2 = (nivel 2)
+c.level23 = (nivel 2 y 3)
+c.level23_denjin = (nivel 2 y 3, con Denjin Renki)
+c.after_normal = (tras el normal gasta barra: LB + X o A)
+c.no_press = sin pulsar
+c.spinning = (sigue girando)
+c.more_hits = (más golpes)
+c.hit = (golpe)
+c.hit2 = (2.º golpe)
+c.with_claw = (con garra)
+c.without_claw = (sin garra)
+c.orb = (con el orbe fuera)
+c.stores = LB guarda
+c.releases = LB otra vez la suelta
+c.old = (mayor)
+c.young = (joven)
+c.back = (atrás)
+c.light = (débil)
+c.heavy = (fuerte)
+c.next = (siguiente)
+c.air = (en el aire)
+c.charge = Ataque de carga
+c.charged_f = (cargada)
+c.charged_m = (cargado)
+c.any = Cualquier especial
+c.repeats = LB sin dirección repite el especial, como siempre
+c.on_release = (sale al soltar)

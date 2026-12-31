@@ -1,0 +1,151 @@
+# Simplified Chinese
+# Each line is: key = text. Only change what comes after the =
+# Keep {0} and {1} where they are: names or numbers go there. If you delete a line, the built-in English text is used.
+# Save the file as UTF-8 and reopen the launcher.
+
+# --- Main screen ---
+help = 点击“开始游戏”或按 Enter 开始
+play = 开始游戏
+starting = 正在启动…
+moves = 招式表
+credit = Street Fighter © CAPCOM · 非官方模组，仅供离线游玩
+option.controls = 简化操作 (LB / LT)
+option.charge = 瞬间蓄力
+option.rivals = 街机模式对手服装多样化
+option.me = 我的服装随机
+option.stages = 随机场景（街机模式 SFV 路线）
+button.costumes = 选择服装
+button.stages = 选择场景
+back = 返回
+
+# --- Messages when you change an option ---
+msg.controls.on = LB = 必杀技（配合方向）。LT = Critical Art，→ V-Skill，↓ V-Trigger，← V-Reversal。点击“招式表”查看。
+msg.controls.off = 普通操作。
+msg.charge.on = Guile、Bison、Chun-Li 等角色不再需要按住方向蓄力。对 CPU 同样有效。
+msg.charge.off = 普通蓄力。
+msg.rivals.on = 街机模式的对手会穿各种服装和颜色。你的服装仍由你自己选择。
+msg.rivals.off = 街机模式的对手会穿平时的服装和颜色。
+msg.me.on = 在街机模式中，你会随机穿上“选择服装”里已开启的一套服装。仅影响外观。
+msg.me.off = 你会穿自己选择的服装。
+msg.stages.on = 在街机模式的 SFV 路线中，每场对战都会随机使用一个已开启的场景。仅影响外观。
+msg.stages.off = 每场对战使用游戏指定的场景。
+msg.color.on = 每个对手会随机使用其服装已有的一种颜色。
+msg.color.off = 每个对手会使用其服装的第一种颜色。
+
+# --- Costume and stage screens ---
+costumes.title = 服装
+stages.title = 场景
+counter = 已开启 {0} / {1}
+costumes.all = 所有服装
+stages.all = 所有场景
+costumes.color = 随机颜色
+costumes.color.off = 随机颜色（目前始终为第一种）
+costumes.empty = 该分组中没有服装。
+stages.empty = 该分组中没有场景。
+costumes.help = 点击分组名称可查看其中的服装。数字表示颜色数量，“?”表示未确认。
+stages.help = 仅用于街机模式的 SFV 路线。点击分组可查看其中的场景。“?”表示分组或名称未确认。
+msg.all.on = {0}：已全部开启。
+msg.all.off = {0}：已全部关闭。
+msg.one.on = {0}：已开启。
+msg.one.off = {0}：已关闭。
+msg.no_costumes = 每个对手都会穿平时的服装。
+msg.no_stages = 如果全部关闭，则由游戏决定场景。
+msg.none_left = 该角色没有已开启的服装，将穿平时的服装。
+msg.unconfirmed_name = （名称未确认）
+msg.unconfirmed_group = （分组未确认）
+
+# --- Group names ---
+group.basics = 基本
+group.nostalgia = 怀旧
+group.summer = 夏日
+group.school = 校园
+group.professions = 职业
+group.sports = 运动
+group.holidays = 节日
+group.halloween = 万圣节
+group.track_suits = 运动服
+group.esports_track_suits = 电竞运动服
+group.crossovers = 联动
+group.brands = 品牌
+group.specials = 特别
+group.unnamed = 未命名
+group.all = 全部
+group.day = 白天
+group.night = 夜晚
+group.classics = 经典
+group.others = 其他
+
+# --- Notices and errors ---
+status.starting = 正在启动 {0}…
+status.running = {0} 已启动。开战吧！
+status.already_open = 游戏已经打开。请先关闭游戏，再点击“开始游戏”。
+status.no_game = 找不到 StreetFighterV.exe。请将模组文件夹放入游戏文件夹。
+status.late = 游戏在 2 分钟内没有启动。
+status.no_mod = 模组未启用：缺少 engine 或 runtime 文件夹。请重新解压整个模组。
+status.error = 错误：{0}
+error.file = {0} 不存在或无法读取。
+error.save = 无法保存：{0}
+error.moves = 启动器旁边缺少 moves.html。
+error.table = 无法打开招式表：{0}
+
+# --- moves.html (here <b> and </b> make text bold) ---
+m.page = SFV · LB 和 LT 招式
+m.title = 招式表
+m.intro = 按下按键（可带方向，也可不带），招式会立即使出，不会先下蹲或迈步。方向是相对的：→ 始终朝向对手。
+m.lb.title = LB · 必杀技
+m.lb.medium = 中版本
+m.lb.ex_t = LB + X 或 LB + A
+m.lb.ex = EX 版本，方向相同，空中也可使用。会消耗气槽；如果气槽不足或没有 EX 版本，则使出普通版本
+m.lb.again_t = 再按一次 LB
+m.lb.again = 在招式过程中按下：按所按方向使出派生招式。绝不会自动使出
+m.lb.hold_t = 按住 LB
+m.lb.hold = 用于有按住版本的招式；轻按则使出普通版本
+m.lb.strength_t = 轻和重
+m.lb.strength = 手动输入指令
+m.lb.wait_t = 如果暂时无法使出
+m.lb.wait = 输入会保留片刻，一旦可以就立即使出
+m.lt.title = LT · 气槽
+m.lt.ca = Critical Art（CA 槽全满）
+m.lt.reversal = 正在防御攻击时为 V-Reversal，否则为 V-Shift
+m.lt.taunt = 挑衅（训练模式中仍为重置位置）
+m.table = 全部 45 名角色 · LB
+m.search = 搜索角色或招式…
+m.character = 角色
+m.air = 空中 LB
+m.followups = 派生招式
+m.reversal = 防御时 ← + LT · V-Reversal?
+m.note.symbols = <b>= LB</b>：该方向没有专属招式，与单按 LB 相同。<b>°</b> 没有 EX 版本。<b>?</b> 名称未确认。<b>/</b> 两个招式：根据状态使出对应的一个（Vega 的爪子、Zeku 的形态等）。在空中，有些招式只能在向前跳跃时使出，这是游戏的规则（Ryu 的 Tatsumaki）。
+m.note.followups = <b>派生招式</b>：▸ 后面是在该招式过程中要按的键（LB = 不带方向）。未列出的方向与单按 LB 相同。如果招式消耗气槽，LB + X 或 A 会使出 EX 版本；标有 LB+X/A 的只能这样使出。“（重）”“（轻）”或不在 LB 上的招式：先手动使出，再用 LB 接续。所有派生招式都还没有在实战中测试过。按住版本也还没有在实战中测试过。
+m.note.lt = V-Skill 和 V-Trigger 是 I 还是 II，取决于你在对战前的选择。没有防御时，← + LT 会使出 V-Shift。V-Trigger 发动期间，Akuma (I) 和 Kage (II) 会使出 Raging Demon，而不是普通的 Critical Art。
+m.note.names = 名称为官方英文名。LB 的招式名已用游戏中保存的指令核对。LT 的标题带有 <b>?</b>：招式类型来自游戏数据，但名称仅来自一份公开列表，无法核对。
+
+# --- Short phrases inside the moves.html tables ---
+c.hold = 按住 LB
+c.again = （再按一次 LB）
+c.level2 = （2 级）
+c.level23 = （2 级和 3 级）
+c.level23_denjin = （2 级和 3 级，Denjin Renki 期间）
+c.after_normal = （普通版本之后会消耗气槽：LB + X 或 A）
+c.no_press = 不按键
+c.spinning = （继续旋转）
+c.more_hits = （更多打击）
+c.hit = （打击）
+c.hit2 = （第 2 击）
+c.with_claw = （有爪）
+c.without_claw = （无爪）
+c.orb = （水晶球在外时）
+c.stores = LB 储存
+c.releases = 再按一次 LB 放出
+c.old = （老年）
+c.young = （年轻）
+c.back = （后）
+c.light = （轻）
+c.heavy = （重）
+c.next = （下一个）
+c.air = （空中）
+c.charge = 冲刺攻击
+c.charged_f = （蓄力）
+c.charged_m = （蓄力）
+c.any = 任意必杀技
+c.repeats = 不带方向的 LB 会照常重复必杀技
+c.on_release = （松开时使出）

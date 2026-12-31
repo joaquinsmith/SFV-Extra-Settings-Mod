@@ -1,0 +1,151 @@
+# English
+# Each line is: key = text. Only change what comes after the =
+# Keep {0} and {1} where they are: names or numbers go there. If you delete a line, the built-in English text is used.
+# Save the file as UTF-8 and reopen the launcher.
+
+# --- Main screen ---
+help = Press PLAY or Enter to start
+play = PLAY
+starting = STARTING…
+moves = MOVE LIST
+credit = Street Fighter © CAPCOM · Unofficial mod, for offline play only
+option.controls = Simplified controls (LB / LT)
+option.charge = Instant charge
+option.rivals = Varied costumes for Arcade rivals
+option.me = Random costumes for me
+option.stages = Random stages (Arcade, SFV path)
+button.costumes = COSTUMES
+button.stages = STAGES
+back = BACK
+
+# --- Messages when you change an option ---
+msg.controls.on = LB = specials (with a direction). LT = Critical Art, → V-Skill, ↓ V-Trigger and ← V-Reversal. Press MOVE LIST to see them.
+msg.controls.off = Normal controls.
+msg.charge.on = Guile, Bison, Chun-Li and the rest no longer need to hold the direction. It also affects the CPU.
+msg.charge.off = Normal charge.
+msg.rivals.on = Arcade rivals will wear varied costumes and colors. You still choose your own costume.
+msg.rivals.off = Arcade rivals will wear their usual costume and color.
+msg.me.on = In Arcade you will wear a random costume from those turned on in COSTUMES. Visual only.
+msg.me.off = You will wear the costume you choose.
+msg.stages.on = On the Arcade SFV path, each fight will use a random stage from those turned on. Visual only.
+msg.stages.off = Each fight will use the stage the game picks.
+msg.color.on = Each rival will wear a random color from those available for the costume.
+msg.color.off = Each rival will wear the first color of the costume.
+
+# --- Costume and stage screens ---
+costumes.title = COSTUMES
+stages.title = STAGES
+counter = {0} of {1} on
+costumes.all = All costumes
+stages.all = All stages
+costumes.color = Random color
+costumes.color.off = Random color (now always the first)
+costumes.empty = There are no costumes in this group.
+stages.empty = There are no stages in this group.
+costumes.help = Click a group name to see its costumes. The number shows how many colors it has; “?” means unconfirmed.
+stages.help = Only for the Arcade SFV path. Click a group to see its stages. “?” means the group or name is unconfirmed.
+msg.all.on = {0}: all on.
+msg.all.off = {0}: all off.
+msg.one.on = {0}: on.
+msg.one.off = {0}: off.
+msg.no_costumes = Each rival will wear their usual costume.
+msg.no_stages = With none turned on, the game picks the stage.
+msg.none_left = None left for this character: the usual costume will be used.
+msg.unconfirmed_name = (unconfirmed name)
+msg.unconfirmed_group = (unconfirmed group)
+
+# --- Group names ---
+group.basics = Basics
+group.nostalgia = Nostalgia
+group.summer = Summer
+group.school = School
+group.professions = Professions
+group.sports = Sports
+group.holidays = Holidays
+group.halloween = Halloween
+group.track_suits = Track suits
+group.esports_track_suits = Esports track suits
+group.crossovers = Crossovers
+group.brands = Brands
+group.specials = Specials
+group.unnamed = Unnamed
+group.all = All
+group.day = Day
+group.night = Night
+group.classics = Classics
+group.others = Others
+
+# --- Notices and errors ---
+status.starting = Starting {0}…
+status.running = {0} is running. Fight!
+status.already_open = The game is already open. Close it before pressing PLAY.
+status.no_game = StreetFighterV.exe was not found. Put the mod folder inside the game folder.
+status.late = The game did not start within 2 minutes.
+status.no_mod = The mod is not active: the engine or runtime folder is missing. Unzip the whole mod again.
+status.error = Error: {0}
+error.file = {0} is missing or cannot be read.
+error.save = Could not save: {0}
+error.moves = moves.html is missing next to the launcher.
+error.table = Could not open the move list: {0}
+
+# --- moves.html (here <b> and </b> make text bold) ---
+m.page = SFV · Moves with LB and LT
+m.title = MOVE LIST
+m.intro = Press the button (with or without a direction) and the move comes out at once, with no crouch or step first. Directions are relative: → is always toward the rival.
+m.lb.title = LB · specials
+m.lb.medium = medium version
+m.lb.ex_t = LB + X, or LB + A
+m.lb.ex = EX version, with the same direction and also in the air. It uses meter; if there is not enough or there is no EX, the normal one comes out
+m.lb.again_t = LB again
+m.lb.again = during the move: its follow-up, with the direction you hold. It never comes out by itself
+m.lb.hold_t = Hold LB
+m.lb.hold = held version, for moves that have one; a tap gives the normal one
+m.lb.strength_t = Light and heavy
+m.lb.strength = by doing the command by hand
+m.lb.wait_t = If it cannot come out yet
+m.lb.wait = it is stored for a moment and comes out as soon as it can
+m.lt.title = LT · gauges
+m.lt.ca = Critical Art (full CA gauge)
+m.lt.reversal = V-Reversal if you are blocking a hit; otherwise V-Shift
+m.lt.taunt = taunt (in Training it still resets the position)
+m.table = All 45 characters · LB
+m.search = Search for a character or move…
+m.character = Character
+m.air = LB in the air
+m.followups = FOLLOW-UPS
+m.reversal = ← + LT while blocking · V-Reversal?
+m.note.symbols = <b>= LB</b>: that direction has no move of its own and repeats the one on LB alone. <b>°</b> has no EX version. <b>?</b> unconfirmed name. <b>/</b> two moves: the one that comes out depends on the state (Vega's claw, Zeku's form…). In the air, some only come out of a forward jump: that is a rule of the game (Ryu's Tatsumaki).
+m.note.followups = <b>FOLLOW-UPS</b>: after ▸ comes what you press during that move (LB = no direction). A direction that is not listed does the same as LB alone. LB + X or A gives the EX version if it uses meter; where it says LB+X/A, it only comes out that way. “(heavy)”, “(light)” or a move that is not on LB: start it by hand and continue with LB. None of them has been tested in a fight yet. The held versions have not been tested in a fight yet.
+m.note.lt = V-Skill and V-Trigger are I or II depending on what you choose before the fight. ← + LT does V-Shift when you are not blocking. With their V-Trigger active, Akuma (I) and Kage (II) do Raging Demon instead of their normal Critical Art.
+m.note.names = Official English names. The LB ones are checked against the command stored in the game. The LT ones have <b>?</b> in the header: the type of move comes from the game data, but the name comes only from a public list and could not be cross-checked.
+
+# --- Short phrases inside the moves.html tables ---
+c.hold = Hold LB
+c.again = (LB again)
+c.level2 = (level 2)
+c.level23 = (level 2 and 3)
+c.level23_denjin = (level 2 and 3, with Denjin Renki)
+c.after_normal = (after the normal one it uses meter: LB + X or A)
+c.no_press = no press
+c.spinning = (keeps spinning)
+c.more_hits = (more hits)
+c.hit = (hit)
+c.hit2 = (2nd hit)
+c.with_claw = (with claw)
+c.without_claw = (without claw)
+c.orb = (with the orb out)
+c.stores = LB stores
+c.releases = LB again releases it
+c.old = (old)
+c.young = (young)
+c.back = (back)
+c.light = (light)
+c.heavy = (heavy)
+c.next = (next)
+c.air = (in the air)
+c.charge = Charge attack
+c.charged_f = (charged)
+c.charged_m = (charged)
+c.any = Any special
+c.repeats = LB with no direction repeats the special, as always
+c.on_release = (comes out on release)

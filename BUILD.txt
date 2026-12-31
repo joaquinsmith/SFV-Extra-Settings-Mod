@@ -1,0 +1,38 @@
+HOW TO BUILD "SFV EXTRA SETTINGS MOD" FROM SOURCE
+
+You need Windows 10 or 11, 64-bit, and an internet connection. Nothing has to
+be installed: the C# compiler is part of Windows (.NET Framework 4).
+
+1. Unzip this folder and rename it to "SFV Extra Settings Mod".
+2. Run source\build_launcher.cmd
+   It creates "SFV Extra Settings Mod.exe". A CS0108 warning is harmless. If it says
+   "CS1619", the folder path is too long: move it somewhere shorter.
+3. Create the "runtime" folder. In a terminal opened in this folder:
+     powershell -ExecutionPolicy Bypass -File source\get_runtime.ps1
+   It downloads the official Python 3.13.17 (python.org) and Frida 17.28.0
+   (PyPI), checks their SHA-256 and unpacks them.
+4. Move the folder inside your StreetFighterV folder and open the launcher.
+
+WHAT IS IN EACH FOLDER
+  engine\     what runs with the game
+    sfv_mod.py       waits for the game and attaches the script
+    sfv_mod.js       runs inside the game
+    commands.js      reads a character's command table and prepares the moves
+    assignments.js   which move goes on each button, and its official name
+    costumes.json, stages.json   names and groups
+  languages\  one text file per language (key = text, UTF-8)
+  source\     launcher source (C#), icon and the script that draws it, build
+              scripts, move list generator
+  docs\       TECHNICAL.md: how it works, addresses, tests, limits
+  launcher_art\  background pictures (artwork by Capcom, not under the license)
+  framing.txt where the face is in each background picture
+  moves.html  the move list; the launcher rewrites it in the chosen language
+
+REBUILDING moves.html (only if you change assignments.js)
+  python source\moves_table.py FOLDER
+It needs a normal Python with "pip install frida==17.28.0", and a folder with
+the command table of each character (BCM_RYU.bin, BCM_KEN.bin...) taken from
+your own copy of the game. Those are Capcom files, so they are not included.
+
+SETTINGS IN THE CODE
+At the top of engine\sfv_mod.py: KEEP_COSTUME, PRESS_MEMORY and EX_WINDOW.

@@ -1,0 +1,4 @@
+# Costumes you do NOT want Arcade rivals to wear. One line per costume:
+#   CODE FOLDER      for example:  RYU 06
+# The code and folder of each rival appear in logs\mod.log ("fighterCode" and "folder").
+# Lines starting with # are ignored.

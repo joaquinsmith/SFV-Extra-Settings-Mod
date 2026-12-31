@@ -1,0 +1,16 @@
+Third-party software in the "runtime" folder. Both are the unmodified official
+files; only python313._pth was edited so that Python finds Frida.
+
+Python 3.13.17 (Windows embeddable package, 64-bit)
+  https://www.python.org/downloads/release/python-31317/
+  License: PYTHON-LICENSE.txt (PSF License and the licenses of the libraries
+  that come with it, such as OpenSSL, SQLite and libffi).
+
+Frida 17.28.0 (Python package for Windows, 64-bit)
+  https://frida.re
+  License: FRIDA-LICENSE.txt (wxWindows Library Licence 3.1, which is the GNU
+  LGPL plus an exception for binaries). LGPL-2.1.txt is the LGPL text.
+  Source code of this version: https://github.com/frida/frida/tree/17.28.0
+  and https://github.com/frida/frida-python/tree/17.28.0
+  Frida itself includes other open source libraries (GLib and others); their
+  licenses are in the source code above.

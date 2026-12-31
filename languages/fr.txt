@@ -1,0 +1,151 @@
+# French
+# Each line is: key = text. Only change what comes after the =
+# Keep {0} and {1} where they are: names or numbers go there. If you delete a line, the built-in English text is used.
+# Save the file as UTF-8 and reopen the launcher.
+
+# --- Main screen ---
+help = Cliquez sur JOUER ou appuyez sur Entrée pour commencer
+play = JOUER
+starting = LANCEMENT…
+moves = COUPS
+credit = Street Fighter © CAPCOM · Mod non officiel, uniquement pour jouer hors ligne
+option.controls = Commandes simplifiées (LB / LT)
+option.charge = Charge instantanée
+option.rivals = Costumes variés pour les rivaux (Arcade)
+option.me = Costumes aléatoires pour moi
+option.stages = Stages aléatoires (Arcade, route SFV)
+button.costumes = COSTUMES
+button.stages = STAGES
+back = RETOUR
+
+# --- Messages when you change an option ---
+msg.controls.on = LB = coups spéciaux (avec direction). LT = Critical Art, → V-Skill, ↓ V-Trigger et ← V-Reversal. Cliquez sur COUPS pour les voir.
+msg.controls.off = Commandes normales.
+msg.charge.on = Guile, Bison, Chun-Li et les autres n'ont plus besoin de maintenir la direction. Cela concerne aussi le CPU.
+msg.charge.off = Charge normale.
+msg.rivals.on = Les rivaux du mode Arcade porteront des costumes et couleurs variés. Vous choisissez toujours le vôtre.
+msg.rivals.off = Les rivaux du mode Arcade porteront leur costume et leur couleur habituels.
+msg.me.on = En Arcade, vous porterez un costume au hasard parmi ceux activés dans COSTUMES. C'est purement visuel.
+msg.me.off = Vous porterez le costume que vous choisissez.
+msg.stages.on = Sur la route SFV du mode Arcade, chaque combat aura un stage au hasard parmi ceux activés. C'est purement visuel.
+msg.stages.off = Chaque combat aura lieu dans le stage choisi par le jeu.
+msg.color.on = Chaque rival portera une couleur au hasard parmi celles de son costume.
+msg.color.off = Chaque rival portera la première couleur de son costume.
+
+# --- Costume and stage screens ---
+costumes.title = COSTUMES
+stages.title = STAGES
+counter = {0} sur {1} activés
+costumes.all = Tous les costumes
+stages.all = Tous les stages
+costumes.color = Couleur aléatoire
+costumes.color.off = Couleur aléatoire (là, toujours la 1re)
+costumes.empty = Aucun costume dans ce groupe.
+stages.empty = Aucun stage dans ce groupe.
+costumes.help = Cliquez sur un groupe pour voir ses costumes. Le nombre indique ses couleurs ; « ? » signifie non confirmé.
+stages.help = Uniquement pour la route SFV du mode Arcade. Cliquez sur un groupe pour voir ses stages. « ? » : groupe ou nom non confirmé.
+msg.all.on = {0} : tout activé.
+msg.all.off = {0} : tout désactivé.
+msg.one.on = {0} : activé.
+msg.one.off = {0} : désactivé.
+msg.no_costumes = Chaque rival portera son costume habituel.
+msg.no_stages = Si aucun n'est activé, le jeu choisit le stage.
+msg.none_left = Il ne lui en reste aucun : le costume habituel sera utilisé.
+msg.unconfirmed_name = (nom non confirmé)
+msg.unconfirmed_group = (groupe non confirmé)
+
+# --- Group names ---
+group.basics = Basiques
+group.nostalgia = Nostalgie
+group.summer = Été
+group.school = École
+group.professions = Métiers
+group.sports = Sport
+group.holidays = Fêtes
+group.halloween = Halloween
+group.track_suits = Survêtements
+group.esports_track_suits = Survêtements esport
+group.crossovers = Crossovers
+group.brands = Marques
+group.specials = Spéciaux
+group.unnamed = Sans nom
+group.all = Tous
+group.day = Jour
+group.night = Nuit
+group.classics = Classiques
+group.others = Autres
+
+# --- Notices and errors ---
+status.starting = Lancement de {0}…
+status.running = {0} est lancé. Au combat !
+status.already_open = Le jeu est déjà ouvert. Fermez-le avant de cliquer sur JOUER.
+status.no_game = StreetFighterV.exe est introuvable. Placez le dossier du mod dans celui du jeu.
+status.late = Le jeu n'a pas démarré en 2 minutes.
+status.no_mod = Le mod n’est pas actif : il manque le dossier engine ou runtime. Décompressez à nouveau tout le mod.
+status.error = Erreur : {0}
+error.file = {0} est absent ou illisible.
+error.save = Impossible d'enregistrer : {0}
+error.moves = moves.html est absent à côté du launcher.
+error.table = Impossible d'ouvrir la liste des coups : {0}
+
+# --- moves.html (here <b> and </b> make text bold) ---
+m.page = SFV · Coups avec LB et LT
+m.title = COUPS
+m.intro = Appuyez sur le bouton (avec ou sans direction) et le coup sort immédiatement, sans s'accroupir ni faire un pas avant. Les directions sont relatives : → est toujours vers le rival.
+m.lb.title = LB · coups spéciaux
+m.lb.medium = version moyenne
+m.lb.ex_t = LB + X, ou LB + A
+m.lb.ex = version EX, avec la même direction et aussi en l'air. Elle consomme de la jauge ; s'il n'y en a pas assez ou pas d'EX, c'est la version normale qui sort
+m.lb.again_t = LB à nouveau
+m.lb.again = pendant le coup : son enchaînement, avec la direction que vous indiquez. Il ne sort jamais tout seul
+m.lb.hold_t = Maintenir LB
+m.lb.hold = version maintenue, pour les coups qui en ont une ; un simple appui donne la version normale
+m.lb.strength_t = Faible et fort
+m.lb.strength = en faisant la commande à la main
+m.lb.wait_t = S'il ne peut pas encore sortir
+m.lb.wait = il est gardé un instant et sort dès que possible
+m.lt.title = LT · jauges
+m.lt.ca = Critical Art (jauge CA pleine)
+m.lt.reversal = V-Reversal si vous bloquez un coup ; sinon, V-Shift
+m.lt.taunt = provocation (en Entraînement, réinitialise toujours la position)
+m.table = Les 45 personnages · LB
+m.search = Rechercher un personnage ou un coup…
+m.character = Personnage
+m.air = LB en l'air
+m.followups = ENCHAÎNEMENTS
+m.reversal = ← + LT en garde · V-Reversal?
+m.note.symbols = <b>= LB</b> : cette direction n'a pas de coup propre et répète celui de LB seul. <b>°</b> pas de version EX. <b>?</b> nom non confirmé. <b>/</b> deux coups : celui qui sort dépend de l'état (la griffe de Vega, la forme de Zeku…). En l'air, certains ne sortent que pendant un saut avant : c'est une règle du jeu (Tatsumaki de Ryu).
+m.note.followups = <b>ENCHAÎNEMENTS</b> : après ▸ vient ce que vous pressez pendant ce coup (LB = sans direction). Une direction absente fait la même chose que LB seul. Avec LB + X ou A, la version EX sort si elle consomme de la jauge ; là où il est écrit LB+X/A, elle ne sort que comme ça. « (fort) », « (faible) » ou un coup absent de LB : commencez à la main et continuez avec LB. Aucun n'a encore été testé en combat. Les versions maintenues n'ont pas encore été testées en combat.
+m.note.lt = Le V-Skill et le V-Trigger sont le I ou le II selon votre choix avant le combat. ← + LT fait un V-Shift quand vous ne bloquez pas. Avec leur V-Trigger actif, Akuma (I) et Kage (II) font Raging Demon au lieu de leur Critical Art normal.
+m.note.names = Noms officiels en anglais. Ceux de LB sont vérifiés avec la commande enregistrée dans le jeu. Ceux de LT portent <b>?</b> dans l'en-tête : le type de coup vient des données du jeu, mais le nom vient seulement d'une liste publique et n'a pas pu être recoupé.
+
+# --- Short phrases inside the moves.html tables ---
+c.hold = Maintenir LB
+c.again = (LB à nouveau)
+c.level2 = (niveau 2)
+c.level23 = (niveaux 2 et 3)
+c.level23_denjin = (niveaux 2 et 3, avec Denjin Renki)
+c.after_normal = (après la version normale, consomme de la jauge : LB + X ou A)
+c.no_press = sans appuyer
+c.spinning = (continue de tourner)
+c.more_hits = (plus de coups)
+c.hit = (frappe)
+c.hit2 = (2e coup)
+c.with_claw = (avec griffe)
+c.without_claw = (sans griffe)
+c.orb = (avec l'orbe sorti)
+c.stores = LB stocke
+c.releases = LB à nouveau la relâche
+c.old = (âgé)
+c.young = (jeune)
+c.back = (arrière)
+c.light = (faible)
+c.heavy = (fort)
+c.next = (suivant)
+c.air = (en l'air)
+c.charge = Attaque chargée
+c.charged_f = (chargé)
+c.charged_m = (chargé)
+c.any = N'importe quel coup spécial
+c.repeats = LB sans direction répète le coup spécial, comme toujours
+c.on_release = (sort au relâchement)

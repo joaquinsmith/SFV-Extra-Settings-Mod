@@ -1,0 +1,151 @@
+# Korean
+# Each line is: key = text. Only change what comes after the =
+# Keep {0} and {1} where they are: names or numbers go there. If you delete a line, the built-in English text is used.
+# Save the file as UTF-8 and reopen the launcher.
+
+# --- Main screen ---
+help = 플레이를 누르거나 Enter 키를 눌러 시작하세요
+play = 플레이
+starting = 시작 중…
+moves = 기술표
+credit = Street Fighter © CAPCOM · 비공식 모드, 오프라인 플레이 전용
+option.controls = 간편 조작 (LB / LT)
+option.charge = 즉시 모으기
+option.rivals = 아케이드 상대 의상 다양하게
+option.me = 내 의상 무작위
+option.stages = 무작위 스테이지 (아케이드 SFV 루트)
+button.costumes = 의상 선택
+button.stages = 스테이지 선택
+back = 뒤로
+
+# --- Messages when you change an option ---
+msg.controls.on = LB = 필살기(방향과 함께). LT = Critical Art, → V-Skill, ↓ V-Trigger, ← V-Reversal. 기술표를 눌러 확인하세요.
+msg.controls.off = 일반 조작입니다.
+msg.charge.on = Guile, Bison, Chun-Li 등은 이제 방향을 계속 누르고 있을 필요가 없습니다. CPU에도 적용됩니다.
+msg.charge.off = 일반 모으기입니다.
+msg.rivals.on = 아케이드 상대가 다양한 의상과 색상으로 나옵니다. 내 의상은 지금처럼 직접 고릅니다.
+msg.rivals.off = 아케이드 상대가 평소 의상과 색상으로 나옵니다.
+msg.me.on = 아케이드에서 "의상 선택"에 켜 둔 의상 중 하나를 무작위로 입습니다. 겉모습만 바뀝니다.
+msg.me.off = 직접 고른 의상을 입습니다.
+msg.stages.on = 아케이드 SFV 루트의 모든 대전이 켜 둔 스테이지 중 무작위로 진행됩니다. 겉모습만 바뀝니다.
+msg.stages.off = 게임이 정한 스테이지에서 대전합니다.
+msg.color.on = 상대의 색상은 해당 의상의 색상 중 무작위로 정해집니다.
+msg.color.off = 상대는 해당 의상의 첫 번째 색상으로 나옵니다.
+
+# --- Costume and stage screens ---
+costumes.title = 의상
+stages.title = 스테이지
+counter = {1}개 중 {0}개 켜짐
+costumes.all = 모든 의상
+stages.all = 모든 스테이지
+costumes.color = 무작위 색상
+costumes.color.off = 무작위 색상 (지금은 항상 첫 번째)
+costumes.empty = 이 그룹에는 의상이 없습니다.
+stages.empty = 이 그룹에는 스테이지가 없습니다.
+costumes.help = 그룹 이름을 누르면 의상이 표시됩니다. 숫자는 색상 수이고, "?"는 미확인입니다.
+stages.help = 아케이드 SFV 루트 전용입니다. 그룹을 누르면 스테이지가 표시됩니다. "?"는 그룹이나 이름이 미확인입니다.
+msg.all.on = {0}: 모두 켰습니다.
+msg.all.off = {0}: 모두 껐습니다.
+msg.one.on = {0}: 켜짐
+msg.one.off = {0}: 꺼짐
+msg.no_costumes = 상대는 평소 의상으로 나옵니다.
+msg.no_stages = 켜진 것이 없으면 게임이 스테이지를 정합니다.
+msg.none_left = 켜진 의상이 없어 평소 의상으로 나옵니다.
+msg.unconfirmed_name = (이름 미확인)
+msg.unconfirmed_group = (그룹 미확인)
+
+# --- Group names ---
+group.basics = 기본
+group.nostalgia = 노스탤지어
+group.summer = 여름
+group.school = 학교
+group.professions = 직업
+group.sports = 스포츠
+group.holidays = 홀리데이
+group.halloween = 할로윈
+group.track_suits = 트레이닝복
+group.esports_track_suits = e스포츠 트레이닝복
+group.crossovers = 크로스오버
+group.brands = 브랜드
+group.specials = 스페셜
+group.unnamed = 이름 없음
+group.all = 전체
+group.day = 낮
+group.night = 밤
+group.classics = 클래식
+group.others = 기타
+
+# --- Notices and errors ---
+status.starting = {0} 시작 중…
+status.running = {0} 실행 중. 파이트!
+status.already_open = 게임이 이미 열려 있습니다. 종료한 뒤 플레이를 누르세요.
+status.no_game = StreetFighterV.exe를 찾을 수 없습니다. 모드 폴더를 게임 폴더 안에 넣으세요.
+status.late = 2분 안에 게임이 시작되지 않았습니다.
+status.no_mod = 모드가 비활성 상태입니다: engine 또는 runtime 폴더가 없습니다. 모드 전체의 압축을 다시 푸세요.
+status.error = 오류: {0}
+error.file = {0} 파일이 없거나 읽을 수 없습니다.
+error.save = 저장할 수 없습니다: {0}
+error.moves = 런처 옆에 moves.html 파일이 없습니다.
+error.table = 기술표를 열 수 없습니다: {0}
+
+# --- moves.html (here <b> and </b> make text bold) ---
+m.page = SFV · LB와 LT 기술
+m.title = 기술표
+m.intro = 버튼을 누르면(방향은 있어도 없어도 됨) 앉거나 한 걸음 움직이는 동작 없이 기술이 바로 나갑니다. 방향은 상대적이며, →는 항상 상대 쪽입니다.
+m.lb.title = LB · 필살기
+m.lb.medium = 중 버전
+m.lb.ex_t = LB + X 또는 LB + A
+m.lb.ex = EX 버전. 방향은 같고 공중에서도 됩니다. 게이지를 쓰며, 부족하거나 EX가 없으면 일반 버전이 나갑니다
+m.lb.again_t = LB 다시 누르기
+m.lb.again = 기술 도중에 누르면 입력한 방향에 따라 파생기가 나갑니다. 저절로 나가는 일은 없습니다
+m.lb.hold_t = LB 길게 누르기
+m.lb.hold = 길게 누르는 버전이 있는 기술에서 쓸 수 있습니다. 짧게 누르면 일반 버전이 나갑니다
+m.lb.strength_t = 약과 강
+m.lb.strength = 커맨드를 직접 입력
+m.lb.wait_t = 아직 기술을 쓸 수 없을 때
+m.lb.wait = 입력을 잠시 기억했다가 가능해지면 바로 나갑니다
+m.lt.title = LT · 게이지
+m.lt.ca = Critical Art (CA 게이지가 가득 찼을 때)
+m.lt.reversal = 공격을 가드 중이면 V-Reversal, 아니면 V-Shift
+m.lt.taunt = 도발 (트레이닝에서는 그대로 위치 초기화)
+m.table = 캐릭터 45명 전체 · LB
+m.search = 캐릭터 또는 기술 검색…
+m.character = 캐릭터
+m.air = 공중에서 LB
+m.followups = 파생기
+m.reversal = 가드 중 ← + LT · V-Reversal?
+m.note.symbols = <b>= LB</b>: 그 방향에는 전용 기술이 없어 LB만 누른 것과 같은 기술이 나갑니다. <b>°</b> EX 버전 없음. <b>?</b> 이름 미확인. <b>/</b> 두 기술: 상태에 따라 나가는 기술이 다릅니다(Vega의 클로, Zeku의 모습 등). 공중에서는 앞 점프 중에만 나가는 기술도 있습니다. 이는 게임의 규칙입니다(Ryu의 Tatsumaki).
+m.note.followups = <b>파생기</b>: ▸ 뒤는 그 기술 도중에 누르는 입력입니다(LB = 방향 없음). 표시되지 않은 방향은 LB만 누른 것과 같습니다. 게이지를 쓰는 기술은 LB + X 또는 A로 EX 버전이 나갑니다. LB+X/A라고 적힌 것은 그 입력으로만 나갑니다. "(강)", "(약)" 또는 LB에 없는 기술은 직접 시작한 뒤 LB로 이어 가세요. 아직 실전에서 확인한 파생기는 없습니다. 길게 누르는 버전도 아직 실전에서 확인하지 않았습니다.
+m.note.lt = V-Skill과 V-Trigger는 대전 전에 고른 I 또는 II입니다. 가드 중이 아닐 때 ← + LT는 V-Shift입니다. V-Trigger 발동 중에 Akuma (I)와 Kage (II)는 일반 Critical Art 대신 Raging Demon을 씁니다.
+m.note.names = 공식 영어 이름입니다. LB 기술 이름은 게임에 저장된 커맨드로 확인했습니다. LT는 제목에 <b>?</b>가 있습니다. 기술 종류는 게임 데이터에서 가져왔지만, 이름은 공개 목록에서만 가져와 대조하지 못했습니다.
+
+# --- Short phrases inside the moves.html tables ---
+c.hold = LB 길게 누르기
+c.again = (LB 다시 누르기)
+c.level2 = (레벨 2)
+c.level23 = (레벨 2, 3)
+c.level23_denjin = (레벨 2, 3, Denjin Renki 중)
+c.after_normal = (일반 버전 뒤에는 게이지 소모: LB + X 또는 A)
+c.no_press = 누르지 않으면
+c.spinning = (계속 회전)
+c.more_hits = (타수 증가)
+c.hit = (타격)
+c.hit2 = (2타)
+c.with_claw = (클로 있음)
+c.without_claw = (클로 없음)
+c.orb = (수정구가 나가 있을 때)
+c.stores = LB 저장
+c.releases = LB 다시 누르면 발사
+c.old = (노년)
+c.young = (청년)
+c.back = (뒤)
+c.light = (약)
+c.heavy = (강)
+c.next = (다음)
+c.air = (공중)
+c.charge = 돌진 공격
+c.charged_f = (모으기)
+c.charged_m = (모으기)
+c.any = 모든 필살기
+c.repeats = 방향 없는 LB는 평소처럼 필살기를 반복
+c.on_release = (떼면 나감)

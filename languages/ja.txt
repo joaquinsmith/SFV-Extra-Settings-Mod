@@ -1,0 +1,151 @@
+# Japanese
+# Each line is: key = text. Only change what comes after the =
+# Keep {0} and {1} where they are: names or numbers go there. If you delete a line, the built-in English text is used.
+# Save the file as UTF-8 and reopen the launcher.
+
+# --- Main screen ---
+help = 「プレイ」をクリックするか Enter を押すと開始します
+play = プレイ
+starting = 起動中…
+moves = 技表
+credit = Street Fighter © CAPCOM · 非公式MOD、オフラインプレイ専用
+option.controls = 簡易操作 (LB / LT)
+option.charge = タメ時間なし
+option.rivals = アーケードの相手の衣装を変える
+option.me = 自分の衣装をランダムにする
+option.stages = ランダムステージ（アーケードSFVルート）
+button.costumes = 衣装を選ぶ
+button.stages = ステージを選ぶ
+back = 戻る
+
+# --- Messages when you change an option ---
+msg.controls.on = LB = 必殺技（方向と同時）。LT = Critical Art、→ V-Skill、↓ V-Trigger、← V-Reversal。「技表」で確認できます。
+msg.controls.off = 通常の操作です。
+msg.charge.on = Guile、Bison、Chun-Li などのタメ技で方向を入れ続ける必要がなくなります。CPUにも適用されます。
+msg.charge.off = 通常のタメ時間です。
+msg.rivals.on = アーケードの相手がさまざまな衣装とカラーで登場します。自分の衣装はこれまでどおり自分で選べます。
+msg.rivals.off = アーケードの相手はいつもの衣装とカラーで登場します。
+msg.me.on = アーケードでは「衣装を選ぶ」でオンにした中からランダムで着用します。見た目だけの変更です。
+msg.me.off = 自分で選んだ衣装を着用します。
+msg.stages.on = アーケードのSFVルートで、オンにした中からランダムなステージで戦います。見た目だけの変更です。
+msg.stages.off = ゲームが決めたステージで戦います。
+msg.color.on = 相手のカラーは、その衣装にある色からランダムで決まります。
+msg.color.off = 相手のカラーは、その衣装の1番目の色になります。
+
+# --- Costume and stage screens ---
+costumes.title = 衣装
+stages.title = ステージ
+counter = {1} 中 {0} がオン
+costumes.all = すべての衣装
+stages.all = すべてのステージ
+costumes.color = ランダムカラー
+costumes.color.off = ランダムカラー（現在は常に1番目）
+costumes.empty = このグループに衣装はありません。
+stages.empty = このグループにステージはありません。
+costumes.help = グループ名をクリックすると衣装が表示されます。数字はカラー数、「?」は未確認です。
+stages.help = アーケードのSFVルート専用です。グループをクリックするとステージが表示されます。「?」はグループか名前が未確認です。
+msg.all.on = {0}：すべてオンにしました。
+msg.all.off = {0}：すべてオフにしました。
+msg.one.on = {0}：オン
+msg.one.off = {0}：オフ
+msg.no_costumes = 相手はいつもの衣装で登場します。
+msg.no_stages = すべてオフの場合、ステージはゲームが決めます。
+msg.none_left = オンの衣装がないため、いつもの衣装になります。
+msg.unconfirmed_name = （名前は未確認）
+msg.unconfirmed_group = （グループは未確認）
+
+# --- Group names ---
+group.basics = 基本
+group.nostalgia = ノスタルジー
+group.summer = 夏
+group.school = 学校
+group.professions = 職業
+group.sports = スポーツ
+group.holidays = ホリデー
+group.halloween = ハロウィン
+group.track_suits = ジャージ
+group.esports_track_suits = eスポーツジャージ
+group.crossovers = コラボ
+group.brands = ブランド
+group.specials = スペシャル
+group.unnamed = 名前なし
+group.all = すべて
+group.day = 昼
+group.night = 夜
+group.classics = クラシック
+group.others = その他
+
+# --- Notices and errors ---
+status.starting = {0} を起動中…
+status.running = {0} を起動しました。ファイト！
+status.already_open = ゲームはすでに起動しています。終了してから「プレイ」をクリックしてください。
+status.no_game = StreetFighterV.exe が見つかりません。MODのフォルダーをゲームのフォルダーに入れてください。
+status.late = 2分以内にゲームが起動しませんでした。
+status.no_mod = MODは無効です：engine または runtime フォルダーがありません。MOD全体をもう一度解凍してください。
+status.error = エラー：{0}
+error.file = {0} がないか、読み込めません。
+error.save = 保存できませんでした：{0}
+error.moves = ランチャーと同じ場所に moves.html がありません。
+error.table = 技表を開けませんでした：{0}
+
+# --- moves.html (here <b> and </b> make text bold) ---
+m.page = SFV · LB と LT の技
+m.title = 技表
+m.intro = ボタンを押すと（方向は入れても入れなくても可）、しゃがみや一歩の動きなしで技がすぐに出ます。方向は相対的で、→ は常に相手の方向です。
+m.lb.title = LB · 必殺技
+m.lb.medium = 中バージョン
+m.lb.ex_t = LB + X または LB + A
+m.lb.ex = EX版。方向は同じで、空中でも使えます。ゲージを消費し、足りない場合やEX版がない場合は通常版が出ます
+m.lb.again_t = もう一度 LB
+m.lb.again = 技の途中で押すと派生技が出ます（入れている方向で変化）。勝手に出ることはありません
+m.lb.hold_t = LB 長押し
+m.lb.hold = 長押し版がある技で使えます。短く押すと通常版が出ます
+m.lb.strength_t = 弱と強
+m.lb.strength = 手動でコマンドを入力します
+m.lb.wait_t = まだ技が出せないとき
+m.lb.wait = 入力を少しの間覚えておき、出せるようになるとすぐに出ます
+m.lt.title = LT · ゲージ
+m.lt.ca = Critical Art（CAゲージ最大時）
+m.lt.reversal = 攻撃をガード中なら V-Reversal、それ以外は V-Shift
+m.lt.taunt = 挑発（トレーニングでは今までどおり位置をリセット）
+m.table = 全45キャラクター · LB
+m.search = キャラクターや技を検索…
+m.character = キャラクター
+m.air = 空中で LB
+m.followups = 派生技
+m.reversal = ガード中に ← + LT · V-Reversal?
+m.note.symbols = <b>= LB</b>：その方向には専用の技がなく、LB のみと同じ技が出ます。<b>°</b> EX版なし。<b>?</b> 名前は未確認。<b>/</b> 2つの技：状態によって出る技が変わります（Vega の爪、Zeku の姿など）。空中では前ジャンプ中にしか出ない技もあります。これはゲームの仕様です（Ryu の Tatsumaki）。
+m.note.followups = <b>派生技</b>：▸ の後ろは、その技の途中で押すものです（LB = 方向なし）。書かれていない方向は LB のみと同じです。ゲージを消費する技は LB + X か A でEX版が出ます。LB+X/A と書かれているものは、その入力でしか出ません。「（強）」「（弱）」や LB にない技は、手動で始めて LB で続けます。派生技はまだ実戦で確認していません。長押し版もまだ実戦で確認していません。
+m.note.lt = V-Skill と V-Trigger は、対戦前に選んだ I か II になります。ガード中でなければ ← + LT で V-Shift が出ます。V-Trigger 発動中、Akuma (I) と Kage (II) は通常の Critical Art の代わりに Raging Demon を出します。
+m.note.names = 名前は公式の英語名です。LB の技名は、ゲームに保存されているコマンドで確認済みです。LT は見出しに <b>?</b> が付いています。技の種類はゲームのデータによるものですが、名前は公開リストだけが元で、照合できていません。
+
+# --- Short phrases inside the moves.html tables ---
+c.hold = LB 長押し
+c.again = （もう一度 LB）
+c.level2 = （レベル2）
+c.level23 = （レベル2・3）
+c.level23_denjin = （レベル2・3、Denjin Renki 中）
+c.after_normal = （通常版の後はゲージを消費：LB + X か A）
+c.no_press = 押さない場合
+c.spinning = （回転を続ける）
+c.more_hits = （ヒット数増加）
+c.hit = （打撃）
+c.hit2 = （2段目）
+c.with_claw = （爪あり）
+c.without_claw = （爪なし）
+c.orb = （水晶玉を出しているとき）
+c.stores = LB で溜める
+c.releases = もう一度 LB で放つ
+c.old = （老）
+c.young = （若）
+c.back = （後ろ）
+c.light = （弱）
+c.heavy = （強）
+c.next = （次）
+c.air = （空中）
+c.charge = 突進攻撃
+c.charged_f = （溜め）
+c.charged_m = （溜め）
+c.any = いずれかの必殺技
+c.repeats = 方向なしの LB は、いつもどおり必殺技をもう一度出す
+c.on_release = （離すと出る）

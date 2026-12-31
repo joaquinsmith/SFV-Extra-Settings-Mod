@@ -1,0 +1,44 @@
+# Framing of the launcher backgrounds.
+# file = x y   (where the face is, in % of the picture: 0 0 is the top left corner)
+# Pictures that come in several sizes use the name without the size.
+# A picture without a line here is shown centered.
+03_vegareveal15.jpg = 48 32
+09_kensdcc13.jpg = 76 22
+09_kolin09.jpg = 25 32
+28_menat01.jpg = 22 14
+Abigail-SFV.jpg = 36 7
+Akuma_art_SFV.jpg = 32 23
+Artwork_Kage_(SFV_AE).jpg = 56 28
+Balrog-SFV.jpg = 34 22
+Birdie-sf5-artwork.jpg = 77 30
+Cammy-sf5-artwork.jpg = 65 26
+Cody-SFV-Wallpaper.jpg = 25 10
+Ed-wallpaper.jpg = 69 10
+FANG-official-artwork.jpg = 18 12
+Falke-street-fighter-v-arcade-edition-principal.jpg = 26 11
+Ibuki-sfv-wallpaper.jpg = 29 20
+NecalliSF5.jpg = 48 25
+Rashid-sf5-artwork.jpg = 88 48
+SFVCE = 26 36
+SFVCE_RyuKage = 49 33
+SFVCE_SCM = 44 30
+SFVCE_Seth = 49 26
+SFV_Blanka_Official_Artwork.jpg = 22 42
+SFV_Character_Art_Alex.jpg = 74 18
+SFV_Character_Art_Laura.jpg = 23 20
+SFV_Juri.jpg = 27 20
+SFV_Sakura_Official_Artwork.jpg = 68 14
+Sfv-G.jpg = 76 17
+Sfv-dhalsim-art.jpg = 73 30
+Sfv-sagat.jpg = 71 10
+Street-Fighter-V-Arte-002.jpg = 37 13
+Street-Fighter-V-Arte-003.jpg = 36 20
+Street-Fighter-V-Arte-004.jpg = 29 20
+Street-Fighter-V-Arte-005.jpg = 32 33
+Street-Fighter-V-Mika-1.jpg = 31 12
+Street-Fighter-V_2015_10-01-15_012.jpg = 34 17
+Street-fighter-v-2016418175759_14.jpg = 72 17
+Street_Fighter_V_Karin_Artwork.jpg = 77 14
+Urien-SFV.jpg = 24 14
+Zeku-SFV.jpg = 27 10
+library_hero.jpg = 50 28

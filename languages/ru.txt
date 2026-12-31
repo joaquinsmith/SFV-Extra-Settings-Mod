@@ -1,0 +1,151 @@
+# Russian
+# Each line is: key = text. Only change what comes after the =
+# Keep {0} and {1} where they are: names or numbers go there. If you delete a line, the built-in English text is used.
+# Save the file as UTF-8 and reopen the launcher.
+
+# --- Main screen ---
+help = Нажмите ИГРАТЬ или Enter, чтобы начать
+play = ИГРАТЬ
+starting = ЗАПУСК…
+moves = ПРИЁМЫ
+credit = Street Fighter © CAPCOM · Неофициальный мод, только для игры офлайн
+option.controls = Упрощённое управление (LB / LT)
+option.charge = Мгновенный заряд
+option.rivals = Разные костюмы соперников в Arcade
+option.me = Случайные костюмы для меня
+option.stages = Случайные арены (Arcade, путь SFV)
+button.costumes = КОСТЮМЫ
+button.stages = АРЕНЫ
+back = НАЗАД
+
+# --- Messages when you change an option ---
+msg.controls.on = LB = спецприёмы (с направлением). LT = Critical Art, → V-Skill, ↓ V-Trigger и ← V-Reversal. Нажмите ПРИЁМЫ, чтобы их увидеть.
+msg.controls.off = Обычное управление.
+msg.charge.on = Guile, Bison, Chun-Li и другим больше не нужно удерживать направление. Это действует и на CPU.
+msg.charge.off = Обычный заряд.
+msg.rivals.on = Соперники в Arcade будут в разных костюмах и цветах. Свой костюм вы по-прежнему выбираете сами.
+msg.rivals.off = Соперники в Arcade будут в своих обычных костюмах и цветах.
+msg.me.on = В Arcade на вас будет случайный костюм из включённых в разделе КОСТЮМЫ. Это только внешний вид.
+msg.me.off = На вас будет выбранный вами костюм.
+msg.stages.on = На пути SFV в Arcade каждый бой пройдёт на случайной арене из включённых. Это только внешний вид.
+msg.stages.off = Каждый бой пройдёт на арене, которую выберет игра.
+msg.color.on = У каждого соперника будет случайный цвет из доступных для его костюма.
+msg.color.off = У каждого соперника будет первый цвет его костюма.
+
+# --- Costume and stage screens ---
+costumes.title = КОСТЮМЫ
+stages.title = АРЕНЫ
+counter = Включено: {0} из {1}
+costumes.all = Все костюмы
+stages.all = Все арены
+costumes.color = Случайный цвет
+costumes.color.off = Случайный цвет (сейчас всегда первый)
+costumes.empty = В этой группе нет костюмов.
+stages.empty = В этой группе нет арен.
+costumes.help = Нажмите на группу, чтобы увидеть её костюмы. Число — количество цветов; «?» — не подтверждено.
+stages.help = Только для пути SFV в Arcade. Нажмите на группу, чтобы увидеть её арены. «?» — группа или название не подтверждены.
+msg.all.on = {0}: всё включено.
+msg.all.off = {0}: всё выключено.
+msg.one.on = {0}: включено.
+msg.one.off = {0}: выключено.
+msg.no_costumes = Каждый соперник будет в своём обычном костюме.
+msg.no_stages = Если ничего не включено, арену выбирает игра.
+msg.none_left = Не осталось ни одного: будет обычный костюм.
+msg.unconfirmed_name = (название не подтверждено)
+msg.unconfirmed_group = (группа не подтверждена)
+
+# --- Group names ---
+group.basics = Базовые
+group.nostalgia = Ностальгия
+group.summer = Лето
+group.school = Школа
+group.professions = Профессии
+group.sports = Спорт
+group.holidays = Праздники
+group.halloween = Хэллоуин
+group.track_suits = Спортивные костюмы
+group.esports_track_suits = Костюмы киберспорта
+group.crossovers = Кроссоверы
+group.brands = Бренды
+group.specials = Особые
+group.unnamed = Без названия
+group.all = Все
+group.day = День
+group.night = Ночь
+group.classics = Классика
+group.others = Другие
+
+# --- Notices and errors ---
+status.starting = Запуск: {0}…
+status.running = {0}: игра запущена. В бой!
+status.already_open = Игра уже открыта. Закройте её, прежде чем нажать ИГРАТЬ.
+status.no_game = StreetFighterV.exe не найден. Поместите папку мода в папку игры.
+status.late = Игра не запустилась за 2 минуты.
+status.no_mod = Мод не активен: нет папки engine или runtime. Распакуйте весь мод ещё раз.
+status.error = Ошибка: {0}
+error.file = {0}: файл отсутствует или не читается.
+error.save = Не удалось сохранить: {0}
+error.moves = Рядом с лаунчером нет файла moves.html.
+error.table = Не удалось открыть список приёмов: {0}
+
+# --- moves.html (here <b> and </b> make text bold) ---
+m.page = SFV · Приёмы на LB и LT
+m.title = ПРИЁМЫ
+m.intro = Нажмите кнопку (с направлением или без), и приём выйдет сразу, без приседания и шага перед ним. Направления относительные: → всегда в сторону соперника.
+m.lb.title = LB · спецприёмы
+m.lb.medium = средняя версия
+m.lb.ex_t = LB + X или LB + A
+m.lb.ex = версия EX, с тем же направлением и также в воздухе. Тратит шкалу; если её не хватает или EX нет, выходит обычная
+m.lb.again_t = LB ещё раз
+m.lb.again = во время приёма: его продолжение, с выбранным направлением. Само оно никогда не выходит
+m.lb.hold_t = Удерживать LB
+m.lb.hold = версия с удержанием, если она есть; короткое нажатие даёт обычную
+m.lb.strength_t = Слабая и сильная
+m.lb.strength = если ввести команду вручную
+m.lb.wait_t = Если приём ещё не может выйти
+m.lb.wait = он запоминается на мгновение и выходит, как только сможет
+m.lt.title = LT · шкалы
+m.lt.ca = Critical Art (полная шкала CA)
+m.lt.reversal = V-Reversal, если вы блокируете удар; если нет — V-Shift
+m.lt.taunt = насмешка (в тренировке по-прежнему сбрасывает позицию)
+m.table = Все 45 персонажей · LB
+m.search = Найти персонажа или приём…
+m.character = Персонаж
+m.air = LB в воздухе
+m.followups = ПРОДОЛЖЕНИЯ
+m.reversal = ← + LT в блоке · V-Reversal?
+m.note.symbols = <b>= LB</b>: у этого направления нет своего приёма, оно повторяет приём LB без направления. <b>°</b> нет версии EX. <b>?</b> название не подтверждено. <b>/</b> два приёма: какой выйдет, зависит от состояния (коготь Vega, облик Zeku…). В воздухе некоторые выходят только в прыжке вперёд: это правило игры (Tatsumaki у Ryu).
+m.note.followups = <b>ПРОДОЛЖЕНИЯ</b>: после ▸ указано, что нажимать во время приёма (LB = без направления). Направление, которого нет в списке, делает то же, что и просто LB. С LB + X или A выходит версия EX, если она тратит шкалу; где написано LB+X/A, приём выходит только так. «(сильный)», «(слабый)» или приём, которого нет на LB: начните вручную и продолжайте с LB. Ни одно продолжение ещё не проверено в бою. Версии с удержанием ещё не проверены в бою.
+m.note.lt = V-Skill и V-Trigger — I или II, в зависимости от вашего выбора перед боем. ← + LT делает V-Shift, когда вы не блокируете. С активным V-Trigger Akuma (I) и Kage (II) делают Raging Demon вместо обычного Critical Art.
+m.note.names = Официальные английские названия. Названия на LB проверены по команде, записанной в игре. У LT в заголовке стоит <b>?</b>: тип приёма взят из данных игры, но название — только из открытого списка, и сверить его не удалось.
+
+# --- Short phrases inside the moves.html tables ---
+c.hold = Удерживать LB
+c.again = (LB ещё раз)
+c.level2 = (уровень 2)
+c.level23 = (уровни 2 и 3)
+c.level23_denjin = (уровни 2 и 3, с Denjin Renki)
+c.after_normal = (после обычного тратит шкалу: LB + X или A)
+c.no_press = без нажатия
+c.spinning = (продолжает вращение)
+c.more_hits = (больше ударов)
+c.hit = (удар)
+c.hit2 = (2-й удар)
+c.with_claw = (с когтем)
+c.without_claw = (без когтя)
+c.orb = (когда сфера выпущена)
+c.stores = LB сохраняет
+c.releases = LB ещё раз выпускает
+c.old = (старый)
+c.young = (молодой)
+c.back = (назад)
+c.light = (слабый)
+c.heavy = (сильный)
+c.next = (следующий)
+c.air = (в воздухе)
+c.charge = Заряженная атака
+c.charged_f = (с зарядом)
+c.charged_m = (с зарядом)
+c.any = Любой спецприём
+c.repeats = LB без направления повторяет спецприём, как всегда
+c.on_release = (выходит при отпускании)
